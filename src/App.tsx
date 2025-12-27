@@ -16,8 +16,8 @@ const App = () => {
       <About />
       <Skills />
       <Experience />
-      <Education />
       <Projects />
+      <Education />
       <Contact />
       <Footer />
     </>
